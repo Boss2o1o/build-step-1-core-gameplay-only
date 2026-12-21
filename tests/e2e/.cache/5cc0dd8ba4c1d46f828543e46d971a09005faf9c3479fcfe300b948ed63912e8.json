@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-21T20:04:53.539Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"GIANT skill — 2x size, 1.5x damage\"",
+        "target": {
+          "role": "button",
+          "name": "GIANT skill — 2x size, 1.5x damage"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "triple-throw-turn.e2e.ts::triple-throw-turn",
+      "targetId": "web",
+      "instructionDigest": "2d3ab031a44707e1f10876639b57c5b0d67a6a7bedb6fed14569e46fbdfe29b8",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed GIANT; the skill button now reads \"GIANT skill — 2x size, 1.5x damage (armed)\" and is pressed. HOLD TO THROW remains available for the next step.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "GIANT skill — 2x size, 1.5x damage (armed)",
+        "states": [
+          "pressed"
+        ]
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "GIANT skill — 2x size, 1.5x damage"
+      }
+    ],
+    "endWaitMs": 10672,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

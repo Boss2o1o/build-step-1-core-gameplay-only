@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "triple-throw-turn",
+    "kind": "interactive",
+    "goal": "A Triple Spread throw resolves and the turn passes to the other player",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press TRIPLE",
+      "Hold HOLD TO THROW and release it",
+      "Press GIANT"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "AIM"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "HOLD TO THROW"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "AIM"
+      }
+    ]
+  }
+}

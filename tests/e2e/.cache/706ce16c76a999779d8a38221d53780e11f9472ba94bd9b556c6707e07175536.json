@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-21T20:52:15.765Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Find Random Match\"",
+        "target": {
+          "role": "button",
+          "name": "Find Random Match"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "quick-match-pairing.e2e.ts::quick-match-pairing",
+      "targetId": "web",
+      "instructionDigest": "430187b57e38affb703ef0e4d282e2e321978c1061828164d2e24a8a4fb7a9ce",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed \"Find Random Match\" in the Online Lobby. The button became disabled and the screen switched to \"Finding an opponent…\" with \"Queue position 0\" and a \"Cancel Queue\" button, so the matchmaking queue started.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Finding an opponent…"
+      },
+      {
+        "text": "You are waiting for an opponent. The match starts automatically as soon as another player joins the queue."
+      },
+      {
+        "text": "Queue position 0"
+      },
+      {
+        "role": "button",
+        "name": "Cancel Queue"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Quick Match"
+      },
+      {
+        "text": "Get paired with the next player who is also looking for a game."
+      },
+      {
+        "role": "button",
+        "name": "Find Random Match"
+      },
+      {
+        "role": "heading",
+        "name": "Custom Room"
+      },
+      {
+        "text": "Create a room and share its 6-character code, or join a friend's room."
+      },
+      {
+        "role": "button",
+        "name": "Create Room"
+      },
+      {
+        "text": "Join Room"
+      },
+      {
+        "role": "textbox",
+        "name": "Join Room",
+        "placeholder": "ABC123"
+      }
+    ],
+    "endWaitMs": 11031,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

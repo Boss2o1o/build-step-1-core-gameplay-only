@@ -1,0 +1,222 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Nunito";
+  src: url("/assets/fonts/Nunito.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 200 900;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 200 800;
+}
+
+@layer base {
+  :root {
+    --font-display: "Bricolage Grotesque";
+    --font-body: "Nunito";
+    --font-mono: "Nunito";
+    --radius: 1.25rem;
+
+    /* Warm daylight — sky, grass, honey wood, coral action */
+    --background: 0.955 0.028 88;
+    --foreground: 0.24 0.045 45;
+    --card: 0.995 0.012 92;
+    --card-foreground: 0.24 0.045 45;
+    --popover: 0.995 0.012 92;
+    --popover-foreground: 0.24 0.045 45;
+
+    --primary: 0.66 0.185 40;
+    --primary-foreground: 0.99 0.01 90;
+
+    --secondary: 0.92 0.05 90;
+    --secondary-foreground: 0.3 0.05 50;
+    --muted: 0.93 0.028 88;
+    --muted-foreground: 0.5 0.035 60;
+
+    --accent: 0.78 0.155 78;
+    --accent-foreground: 0.26 0.06 55;
+
+    --destructive: 0.6 0.21 20;
+    --destructive-foreground: 0.99 0.01 90;
+
+    --success: 0.62 0.16 145;
+    --success-foreground: 0.99 0.01 90;
+    --warning: 0.8 0.16 82;
+    --warning-foreground: 0.26 0.06 55;
+
+    --border: 0.86 0.03 80;
+    --input: 0.86 0.03 80;
+    --ring: 0.66 0.185 40;
+
+    --chart-1: 0.66 0.185 40;
+    --chart-2: 0.72 0.14 225;
+    --chart-3: 0.62 0.16 145;
+    --chart-4: 0.78 0.155 78;
+    --chart-5: 0.58 0.12 55;
+
+    --sidebar: 0.955 0.028 88;
+    --sidebar-foreground: 0.24 0.045 45;
+    --sidebar-primary: 0.66 0.185 40;
+    --sidebar-primary-foreground: 0.99 0.01 90;
+    --sidebar-accent: 0.92 0.05 90;
+    --sidebar-accent-foreground: 0.3 0.05 50;
+    --sidebar-border: 0.86 0.03 80;
+    --sidebar-ring: 0.66 0.185 40;
+
+    /* Game-specific surface tokens (UI chrome only; canvas draws literals) */
+    --stage-frame: 0.28 0.05 55;
+    --player-one: 0.7 0.16 55;
+    --player-two: 0.64 0.12 235;
+    --sky: 0.88 0.075 225;
+    --grass: 0.72 0.14 142;
+
+    /* Online PvP chrome: lobby/room-code surfaces */
+    --online: 0.62 0.15 250;
+    --online-foreground: 0.99 0.01 90;
+    --code-surface: 0.97 0.02 90;
+    --code-foreground: 0.28 0.06 50;
+  }
+
+  .dark {
+    --background: 0.22 0.035 55;
+    --foreground: 0.95 0.02 88;
+    --card: 0.27 0.04 55;
+    --card-foreground: 0.95 0.02 88;
+    --popover: 0.3 0.04 55;
+    --popover-foreground: 0.95 0.02 88;
+
+    --primary: 0.72 0.17 45;
+    --primary-foreground: 0.2 0.04 50;
+
+    --secondary: 0.32 0.04 55;
+    --secondary-foreground: 0.9 0.02 88;
+    --muted: 0.32 0.04 55;
+    --muted-foreground: 0.72 0.03 80;
+
+    --accent: 0.8 0.15 78;
+    --accent-foreground: 0.22 0.05 55;
+
+    --destructive: 0.66 0.2 22;
+    --destructive-foreground: 0.98 0.01 90;
+
+    --success: 0.72 0.15 145;
+    --success-foreground: 0.2 0.04 50;
+    --warning: 0.82 0.15 82;
+    --warning-foreground: 0.22 0.05 55;
+
+    --border: 0.4 0.04 55;
+    --input: 0.4 0.04 55;
+    --ring: 0.72 0.17 45;
+
+    --chart-1: 0.72 0.17 45;
+    --chart-2: 0.74 0.13 225;
+    --chart-3: 0.72 0.15 145;
+    --chart-4: 0.82 0.15 82;
+    --chart-5: 0.66 0.12 55;
+
+    --sidebar: 0.27 0.04 55;
+    --sidebar-foreground: 0.95 0.02 88;
+    --sidebar-primary: 0.72 0.17 45;
+    --sidebar-primary-foreground: 0.2 0.04 50;
+    --sidebar-accent: 0.32 0.04 55;
+    --sidebar-accent-foreground: 0.9 0.02 88;
+    --sidebar-border: 0.4 0.04 55;
+    --sidebar-ring: 0.72 0.17 45;
+
+    --stage-frame: 0.18 0.04 55;
+    --player-one: 0.76 0.15 55;
+    --player-two: 0.72 0.12 235;
+    --sky: 0.5 0.09 235;
+    --grass: 0.6 0.13 142;
+
+    --online: 0.7 0.14 250;
+    --online-foreground: 0.2 0.04 50;
+    --code-surface: 0.32 0.04 55;
+    --code-foreground: 0.95 0.02 88;
+  }
+
+  * {
+    @apply border-border;
+  }
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition-property: color, background-color, border-color,
+      text-decoration-color, fill, stroke, outline-color, opacity, box-shadow,
+      transform, filter, backdrop-filter;
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* No text selection / touch callout on game controls */
+  .no-touch-select {
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    touch-action: manipulation;
+  }
+
+  .btn-3d {
+    box-shadow: 0 6px 0 0 oklch(var(--primary) / 0.55), 0 12px 24px -8px
+      oklch(0.2 0.05 45 / 0.4);
+  }
+
+  .btn-3d-pressed {
+    box-shadow: 0 2px 0 0 oklch(var(--primary) / 0.55), 0 4px 10px -6px
+      oklch(0.2 0.05 45 / 0.4);
+    transform: translateY(4px);
+  }
+
+  .stage-frame {
+    box-shadow: 0 0 0 4px oklch(var(--stage-frame) / 0.9), 0 18px 40px -16px
+      oklch(0.2 0.05 45 / 0.45);
+  }
+
+  /* 3D button variants for the online/lobby actions */
+  .btn-3d-online {
+    box-shadow: 0 6px 0 0 oklch(var(--online) / 0.55), 0 12px 24px -8px
+      oklch(0.2 0.05 45 / 0.4);
+  }
+
+  .btn-3d-online-pressed {
+    box-shadow: 0 2px 0 0 oklch(var(--online) / 0.55), 0 4px 10px -6px
+      oklch(0.2 0.05 45 / 0.4);
+    transform: translateY(4px);
+  }
+
+  /* Big monospace-ish room code plate */
+  .room-code {
+    font-family: var(--font-display);
+    letter-spacing: 0.35em;
+    text-indent: 0.35em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Queue waiting shimmer bar */
+  .shimmer-bar {
+    background-image: linear-gradient(
+      90deg,
+      oklch(var(--muted)) 0%,
+      oklch(var(--accent) / 0.35) 50%,
+      oklch(var(--muted)) 100%
+    );
+    background-size: 200% 100%;
+  }
+}

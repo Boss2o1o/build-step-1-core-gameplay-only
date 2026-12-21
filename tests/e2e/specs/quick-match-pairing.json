@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "quick-match-pairing",
+    "kind": "interactive",
+    "goal": "Two waiting players are paired automatically and both enter the online match",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "persona": "second-player",
+    "steps": [
+      "Sign in",
+      "Press Online PvP",
+      "Press Find Random Match"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Local 2P Practice"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Find Random Match"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Cancel Queue"
+      }
+    ]
+  }
+}

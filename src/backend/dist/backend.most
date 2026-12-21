@@ -1,0 +1,145 @@
+// Version: 4.0.0
+type AccessControlState__204832294 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__256279894>
+  };
+type Data__788600287<K, V> =
+  {var count : Nat__402453670; kvs : [var ?(K, V)]};
+type Internal__490304972<K, V> =
+  {children : [var ?Node__431649168<K, V>]; data : Data__788600287<K, V>};
+type Leaf__980843946<K, V> = {data : Data__788600287<K, V>};
+type Map__708614415<K, V> = Map__971250969<K, V>;
+type Map__89396485<K, V> =
+  {var root : Node__431649168<K, V>; var size : Nat__402453670};
+type Map__971250969<K, V> = Map__89396485<K, V>;
+type MatchStatus__591278017 = {#active; #finished};
+type MatchStatus__782909815 = {#active; #finished};
+type Match__313746078 =
+  {
+    createdAt : Timestamp__876471016;
+    currentTurn : PlayerId__813584850;
+    id : Nat;
+    lastShot : ?ShotRecord__1049892449;
+    p1 : PlayerId__813584850;
+    p1Hp : Nat;
+    p1Skills : PlayerSkills__492959016;
+    p2 : PlayerId__813584850;
+    p2Hp : Nat;
+    p2Skills : PlayerSkills__492959016;
+    seq : Nat;
+    status : MatchStatus__782909815;
+    turnDeadline : Timestamp__876471016;
+    wind : Int;
+    winner : ?PlayerId__813584850
+  };
+type Match__484445258 =
+  {
+    createdAt : Int;
+    currentTurn : Principal;
+    id : Nat;
+    lastShot : ?ShotRecord__1038618960;
+    p1 : Principal;
+    p1Hp : Nat;
+    p1Skills : PlayerSkills__269550252;
+    p2 : Principal;
+    p2Hp : Nat;
+    p2Skills : PlayerSkills__269550252;
+    seq : Nat;
+    status : MatchStatus__591278017;
+    turnDeadline : Int;
+    wind : Int;
+    winner : ?Principal
+  };
+type Nat__402453670 = Nat__920180692;
+type Nat__920180692 = Nat;
+type NewActor__706903516 =
+  {
+    accessControlState : AccessControlState__204832294;
+    matches : Map__708614415<Nat, Match__484445258>;
+    nextMatchId : {var value : Nat};
+    queue : QueueState__1056842500;
+    rooms : Map__708614415<Text, Room__559617156>
+  };
+type NewActor__769816496 =
+  {accessControlState : AccessControlState__204832294};
+type Node__431649168<K, V> =
+  {#internal : Internal__490304972<K, V>; #leaf : Leaf__980843946<K, V>};
+type OldActor__512397517 = {};
+type OldActor__778007529 =
+  {accessControlState : AccessControlState__204832294};
+type PlayerId__813584850 = Principal;
+type PlayerSkills__269550252 =
+  {giant : SkillState__229562590; triple : SkillState__229562590};
+type PlayerSkills__492959016 =
+  {giant : SkillState__377744447; triple : SkillState__377744447};
+type QueueState__1056842500 =
+  {matched : Map__708614415<Principal, Nat>; var order : [Principal]};
+type Room__559617156 = {code : Text; createdAt : Int; creator : Principal};
+type Room__609065637 =
+  {
+    code : Text;
+    createdAt : Timestamp__876471016;
+    creator : PlayerId__813584850
+  };
+type ShotRecord__1038618960 =
+  {
+    angle : Nat;
+    damage : Nat;
+    hitPlayer : ?Principal;
+    impactX : Nat;
+    impactY : Nat;
+    power : Nat;
+    seq : Nat;
+    shooter : Principal;
+    skill : ?SkillId__295660510;
+    triple : Bool;
+    wind : Int
+  };
+type ShotRecord__1049892449 =
+  {
+    angle : Nat;
+    damage : Nat;
+    hitPlayer : ?PlayerId__813584850;
+    impactX : Nat;
+    impactY : Nat;
+    power : Nat;
+    seq : Nat;
+    shooter : PlayerId__813584850;
+    skill : ?SkillId__807779221;
+    triple : Bool;
+    wind : Int
+  };
+type SkillId__295660510 = {#giant; #triple};
+type SkillId__807779221 = {#giant; #triple};
+type SkillState__229562590 = {armed : Bool; used : Bool};
+type SkillState__377744447 = {armed : Bool; used : Bool};
+type Timestamp__876471016 = Int;
+type UserRole__256279894 = {#admin; #guest; #user};
+{
+  "00000000_000000" : OldActor__512397517 -> NewActor__769816496;
+  "20261221_203000" : (old : OldActor__778007529) -> NewActor__706903516
+}
+actor  {
+  stable accessControlState :
+    {
+      var adminAssigned : Bool;
+      userRoles : Map__708614415<Principal, UserRole__256279894>
+    };
+  stable matches :
+    {
+      var root : Node__431649168<Nat, Match__313746078>;
+      var size : Nat__402453670
+    };
+  stable nextMatchId : {var value : Nat};
+  stable queue :
+    {
+      matched : Map__708614415<PlayerId__813584850, Nat>;
+      var order : [PlayerId__813584850]
+    };
+  stable rooms :
+    {
+      var root : Node__431649168<Text, Room__609065637>;
+      var size : Nat__402453670
+    }
+};

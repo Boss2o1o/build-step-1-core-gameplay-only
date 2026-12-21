@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "aim-slider-bounds",
+    "kind": "interactive",
+    "goal": "The aim slider clamps at its 20 and 80 degree limits",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Set the aim slider to 20 degrees",
+      "Set the aim slider to 80 degrees"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "20°"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "80°"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "HOLD TO THROW"
+      }
+    ]
+  }
+}

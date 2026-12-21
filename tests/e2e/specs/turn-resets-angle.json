@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "turn-resets-angle",
+    "kind": "interactive",
+    "goal": "After a throw resolves, the next turn starts again at 45 degrees",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Set the aim slider to 70",
+      "Press the HOLD TO THROW button"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "70°"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "45°"
+      }
+    ]
+  }
+}

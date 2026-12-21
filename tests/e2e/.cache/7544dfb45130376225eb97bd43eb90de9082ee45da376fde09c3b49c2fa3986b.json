@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-21T20:48:40.717Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Local 2P Practice Same-screen duel, no …\"",
+        "target": {
+          "role": "button",
+          "name": "Local 2P Practice Same-screen duel, no sign-in needed"
+        }
+      },
+      {
+        "name": "tapAt",
+        "summary": "tap the point (575, 527) on slider (1 of 1)",
+        "point": {
+          "x": 575,
+          "y": 527
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "within": {
+          "target": {
+            "role": "slider",
+            "position": {
+              "index": 0,
+              "of": 1
+            }
+          },
+          "fx": 0.4268,
+          "fy": 0.25
+        }
+      },
+      {
+        "name": "press",
+        "summary": "press \"ArrowRight\" on slider (1 of 1)",
+        "target": {
+          "role": "slider",
+          "position": {
+            "index": 0,
+            "of": 1
+          }
+        },
+        "key": "ArrowRight"
+      },
+      {
+        "name": "press",
+        "summary": "press \"ArrowLeft\" on slider (1 of 1)",
+        "target": {
+          "role": "slider",
+          "position": {
+            "index": 0,
+            "of": 1
+          }
+        },
+        "key": "ArrowLeft"
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "aim-throw-and-wind-badge.e2e.ts::aim-throw-and-wind-badge",
+      "targetId": "web",
+      "instructionDigest": "454163f31b153f0d577e50a8d89e44e4288b64f7cefec522a94a8723cd8fad4c",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Opened Local 2P Practice; the aim slider already read 45° (verified by nudging to 46° and back to 45°). Screen shows Aim 45°, Power 0%, and the HOLD TO THROW button, which was not pressed.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Player 1"
+      },
+      {
+        "text": "100/100"
+      },
+      {
+        "text": "Player 2"
+      },
+      {
+        "name": "Fence Duel playfield: Cat on the left, Dog on the right, wooden fence in the middle"
+      },
+      {
+        "text": "Skills"
+      },
+      {
+        "text": "GIANT"
+      },
+      {
+        "text": "TRIPLE"
+      },
+      {
+        "text": "Aim"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Fence Duel"
+      },
+      {
+        "text": "Lob striped balls over the fence. Cat versus Dog."
+      },
+      {
+        "text": "Local 2P Practice"
+      },
+      {
+        "text": "Same-screen duel, no sign-in needed"
+      },
+      {
+        "text": "Online PvP"
+      },
+      {
+        "text": "Sign in with Internet Identity to play online"
+      },
+      {
+        "text": "Online play needs sign-in."
+      },
+      {
+        "role": "button",
+        "name": "Sign in with Internet Identity"
+      }
+    ],
+    "endWaitMs": 11962,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "aim-and-wind-badge",
+    "kind": "interactive",
+    "goal": "The aim slider still sets the angle and the wind badge still shows on the stage",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Set the aim slider to 65",
+      "Hold HOLD TO THROW and release it"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "65°"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "HOLD TO THROW"
+      }
+    ]
+  }
+}

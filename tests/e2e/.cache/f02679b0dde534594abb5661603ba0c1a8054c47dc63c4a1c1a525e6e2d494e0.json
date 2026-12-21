@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-21T19:38:22.716Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tapAt",
+        "summary": "tap the point (573, 525) on slider (1 of 1)",
+        "point": {
+          "x": 573,
+          "y": 525
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "within": {
+          "target": {
+            "role": "slider",
+            "position": {
+              "index": 0,
+              "of": 1
+            }
+          },
+          "fx": 0.3018,
+          "fy": 0.125
+        }
+      },
+      {
+        "name": "press",
+        "summary": "press \"ArrowRight\" on slider (1 of 1)",
+        "target": {
+          "role": "slider",
+          "position": {
+            "index": 0,
+            "of": 1
+          }
+        },
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "press",
+        "summary": "press \"ArrowRight\" on slider (1 of 1)",
+        "target": {
+          "role": "slider",
+          "position": {
+            "index": 0,
+            "of": 1
+          }
+        },
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "turn-resets-angle.e2e.ts::turn-resets-angle",
+      "targetId": "web",
+      "instructionDigest": "ba643c8e8ed150a6f58313e578b86369ff700ec87c1912e62f55a663b1c11629",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Set the Aim slider to 70° (label now reads \"70°\", slider handle near the right end). Power bar still 0%; HOLD TO THROW not pressed.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "70°"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "45°"
+      }
+    ],
+    "endWaitMs": 12104,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

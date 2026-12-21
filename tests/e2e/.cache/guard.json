@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "flows": {
+    "aim-and-wind-badge": {
+      "plan": [
+        "1638e38f6b38be6d",
+        "249147faa83a7bb2",
+        "2de387760168567f",
+        "ff1f32dc923641f9"
+      ],
+      "last": "passed"
+    },
+    "aim-slider-bounds": {
+      "plan": [
+        "235bd3c99216c9d5",
+        "95f65998501df32a",
+        "ad1542f88305fea6",
+        "fbc530a572966338"
+      ],
+      "last": "passed"
+    },
+    "custom-room-create-cancel": {
+      "plan": [
+        "08f846527d37ea5e",
+        "09f13fad5f532ba1",
+        "0e546d7e51f4d0cf",
+        "4dc3b0288b28b7a3",
+        "7d191af6a1cd1805",
+        "7dc4b07892c469f7",
+        "80c4c14a73d0fac2",
+        "992fc37433b2cb46",
+        "c088c70409a990bc",
+        "e8880413994cd6fa",
+        "f660d4456d41e0a0"
+      ],
+      "last": "passed"
+    },
+    "giant-throw-used": {
+      "plan": [
+        "25c836d640a8fe9c",
+        "2fdd9718e8a174e9",
+        "30461bd52038e5a8",
+        "4735143adb40fb09",
+        "8618e0d6e96dbf58",
+        "90a5a6853769d3e2",
+        "92166b1d21fce21e",
+        "934141276cc0f990",
+        "b184a3800444ea32",
+        "ce14944fbcc6fb6d",
+        "dcaf3fb4a77161e3"
+      ],
+      "last": "passed"
+    },
+    "home-and-local-practice": {
+      "plan": [
+        "08f846527d37ea5e",
+        "09f13fad5f532ba1",
+        "0e546d7e51f4d0cf",
+        "4dc3b0288b28b7a3",
+        "7d191af6a1cd1805",
+        "7dc4b07892c469f7",
+        "80c4c14a73d0fac2",
+        "992fc37433b2cb46",
+        "c088c70409a990bc",
+        "e8880413994cd6fa",
+        "f660d4456d41e0a0"
+      ],
+      "last": "passed"
+    },
+    "online-lobby-signin": {
+      "plan": [
+        "08f846527d37ea5e",
+        "09f13fad5f532ba1",
+        "0e546d7e51f4d0cf",
+        "4dc3b0288b28b7a3",
+        "7d191af6a1cd1805",
+        "7dc4b07892c469f7",
+        "80c4c14a73d0fac2",
+        "992fc37433b2cb46",
+        "c088c70409a990bc",
+        "e8880413994cd6fa",
+        "f660d4456d41e0a0"
+      ],
+      "last": "passed"
+    },
+    "quick-match-pairing": {
+      "plan": [
+        "2b4da6bf8a606f6c",
+        "3ea39ee16270d25c",
+        "6d1e78710e459777",
+        "79bd891e3ab4f33e",
+        "9bbd4d6664d70deb",
+        "9de76462a6d1c914",
+        "a08b3c1a610037c0",
+        "a50612ca24f09d31",
+        "c59cf04f2c321129",
+        "d6f485980a82407a",
+        "e97a03fadeb41cb1",
+        "ecbdb8ff57a6fe81",
+        "f04f200cf82a79ca"
+      ],
+      "last": "passed"
+    },
+    "quick-match-queue-cancel": {
+      "plan": [
+        "08f846527d37ea5e",
+        "09f13fad5f532ba1",
+        "0e546d7e51f4d0cf",
+        "4dc3b0288b28b7a3",
+        "7d191af6a1cd1805",
+        "7dc4b07892c469f7",
+        "80c4c14a73d0fac2",
+        "992fc37433b2cb46",
+        "c088c70409a990bc",
+        "e8880413994cd6fa",
+        "f660d4456d41e0a0"
+      ],
+      "last": "passed"
+    },
+    "skills-row-and-arm": {
+      "plan": [
+        "2e25f46e7556b604",
+        "4735143adb40fb09",
+        "d585896814e279b9"
+      ],
+      "last": "passed"
+    },
+    "triple-throw-turn": {
+      "plan": [
+        "4735143adb40fb09",
+        "50441dad7a80fc98",
+        "528610a6130f082c",
+        "87ee875e3e1dfcdb",
+        "be8a5d078ff179a0"
+      ],
+      "last": "passed"
+    },
+    "turn-resets-angle": {
+      "plan": [
+        "574a7d7578a9c242",
+        "61022a8906acff95"
+      ],
+      "last": "passed"
+    }
+  },
+  "order": [
+    "aim-slider-bounds",
+    "turn-resets-angle",
+    "skills-row-and-arm",
+    "giant-throw-used",
+    "triple-throw-turn",
+    "aim-and-wind-badge",
+    "quick-match-pairing",
+    "home-and-local-practice",
+    "online-lobby-signin",
+    "quick-match-queue-cancel",
+    "custom-room-create-cancel"
+  ]
+}

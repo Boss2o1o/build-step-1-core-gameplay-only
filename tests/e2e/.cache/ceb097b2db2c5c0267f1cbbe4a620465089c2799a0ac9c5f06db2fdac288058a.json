@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-21T20:05:12.895Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "longPress",
+        "summary": "long-press button \"HOLD TO THROW\"",
+        "target": {
+          "role": "button",
+          "name": "HOLD TO THROW"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "aim-and-wind-badge.e2e.ts::aim-and-wind-badge",
+      "targetId": "web",
+      "instructionDigest": "c1988996c02dff74497126d7b3ae9c92c00c50b798836b7e6f6773393d03ce09",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Held HOLD TO THROW (button and controls became disabled while held) and released it; the throw resolved and the turn passed to Player 2 (now active, 100/100 each). Aim reset to 45° for the new turn.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "45°"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "65°"
+      }
+    ],
+    "endWaitMs": 14269,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

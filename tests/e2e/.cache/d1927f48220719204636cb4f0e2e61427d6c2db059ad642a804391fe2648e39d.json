@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-21T19:37:37.639Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap slider (1 of 1)",
+        "target": {
+          "role": "slider",
+          "position": {
+            "index": 0,
+            "of": 1
+          }
+        }
+      },
+      {
+        "name": "press",
+        "summary": "press \"ArrowRight\" on slider (1 of 1)",
+        "target": {
+          "role": "slider",
+          "position": {
+            "index": 0,
+            "of": 1
+          }
+        },
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      },
+      {
+        "name": "pressKey",
+        "summary": "press \"ArrowRight\" on the focused field",
+        "key": "ArrowRight"
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "aim-and-throw.e2e.ts::aim-and-throw",
+      "targetId": "web",
+      "instructionDigest": "9943ec73a104f67d06c45736db7bfde9c683689408d7da70dce14fd3df1ceebe",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Set the Aim slider to 65° (label now reads \"65°\", slider handle moved right). Did not touch HOLD TO THROW.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "65°"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "45°"
+      }
+    ],
+    "endWaitMs": 11842,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

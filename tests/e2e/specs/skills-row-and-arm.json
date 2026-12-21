@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "skills-row-and-arm",
+    "kind": "interactive",
+    "goal": "The active player sees a GIANT and TRIPLE skill row above the aim slider and can arm one skill at a time",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press GIANT",
+      "Press TRIPLE",
+      "Press TRIPLE"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "AIM"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "TRIPLE"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "GIANT"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "AIM"
+      }
+    ]
+  }
+}

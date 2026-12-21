@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-21T22:17:51.705Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Online PvP Signed in as 67wbj…uqe\"",
+        "target": {
+          "role": "button",
+          "name": "Online PvP Signed in as 67wbj…uqe"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "custom-room-create-cancel.e2e.ts::custom-room-create-cancel",
+      "targetId": "web",
+      "instructionDigest": "bc9f7eaeba3b78e9b9627b2d4fd84ebc3c7847c8264302f83eead414a547ef40",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped Online PvP and the Online Lobby opened, showing Quick Match (Find Random Match) and Custom Room sections with Create Room, Join Room textbox and a disabled Join Room button. Did not press Create Room.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Back"
+      },
+      {
+        "text": "Signed in"
+      },
+      {
+        "role": "heading",
+        "name": "Online Lobby"
+      },
+      {
+        "text": "Pick a random opponent or invite a friend with a room code."
+      },
+      {
+        "role": "heading",
+        "name": "Quick Match"
+      },
+      {
+        "text": "Get paired with the next player who is also looking for a game."
+      },
+      {
+        "role": "button",
+        "name": "Find Random Match"
+      },
+      {
+        "role": "heading",
+        "name": "Custom Room"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Fence Duel"
+      },
+      {
+        "text": "Lob striped balls over the fence. Cat versus Dog."
+      },
+      {
+        "text": "Local 2P Practice"
+      },
+      {
+        "text": "Same-screen duel, no sign-in needed"
+      },
+      {
+        "text": "Online PvP"
+      },
+      {
+        "text": "Signed in as 67wbj…uqe"
+      },
+      {
+        "role": "button",
+        "name": "Sign out"
+      },
+      {
+        "role": "button",
+        "name": "Local 2P Practice Same-screen duel, no sign-in needed"
+      }
+    ],
+    "endWaitMs": 10667,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

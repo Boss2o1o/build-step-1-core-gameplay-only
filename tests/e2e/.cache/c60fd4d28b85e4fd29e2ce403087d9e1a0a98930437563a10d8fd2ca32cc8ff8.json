@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-21T21:01:28.057Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Cancel Room\"",
+        "target": {
+          "role": "button",
+          "name": "Cancel Room"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "custom-room-create-cancel.e2e.ts::custom-room-create-cancel",
+      "targetId": "web",
+      "instructionDigest": "2291eacb51b0b31511d620f944b4c69c2f7b4dde4748d022bd39d0b210aaeb60",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed \"Cancel Room\" on the open room (code Y3K4UJ). The room closed and the Online Lobby returned to its default state showing Quick Match (Find Random Match) and Custom Room (Create Room, Join Room textbox and disabled Join Room button).",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Quick Match"
+      },
+      {
+        "text": "Get paired with the next player who is also looking for a game."
+      },
+      {
+        "role": "button",
+        "name": "Find Random Match"
+      },
+      {
+        "role": "heading",
+        "name": "Custom Room"
+      },
+      {
+        "text": "Create a room and share its 6-character code, or join a friend's room."
+      },
+      {
+        "role": "button",
+        "name": "Create Room"
+      },
+      {
+        "text": "Join Room"
+      },
+      {
+        "role": "textbox",
+        "name": "Join Room",
+        "placeholder": "ABC123"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "status",
+        "name": "Room code Y3K4UJ",
+        "text": "Y3K4UJ"
+      },
+      {
+        "role": "heading",
+        "name": "Your room is open"
+      },
+      {
+        "text": "Share this code with a friend. The room is waiting for another player."
+      },
+      {
+        "role": "button",
+        "name": "Copy"
+      },
+      {
+        "text": "Waiting for another player to join"
+      },
+      {
+        "role": "button",
+        "name": "Cancel Room"
+      }
+    ],
+    "endWaitMs": 11023,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

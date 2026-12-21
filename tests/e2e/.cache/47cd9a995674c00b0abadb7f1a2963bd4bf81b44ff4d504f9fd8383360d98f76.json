@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-21T20:04:44.957Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "longPress",
+        "summary": "long-press button \"HOLD TO THROW\"",
+        "target": {
+          "role": "button",
+          "name": "HOLD TO THROW"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "giant-throw-used.e2e.ts::giant-throw-used",
+      "targetId": "web",
+      "instructionDigest": "34e071840f3909efaee27ab96d8f4d45c70a5198160336038435d6f0bcb8f6cc",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Held HOLD TO THROW and released it. The throw fired: GIANT went from armed to used (then reset to available), the aim slider and HOLD TO THROW were briefly disabled during the shot, and the playfield shows the projectile trail. Turn appears to have passed to Player 2.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "GIANT skill — 2x size, 1.5x damage"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "GIANT skill — 2x size, 1.5x damage (armed)",
+        "states": [
+          "pressed"
+        ]
+      }
+    ],
+    "endWaitMs": 12852,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

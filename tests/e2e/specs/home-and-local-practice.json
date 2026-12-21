@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "home-and-local-practice",
+    "kind": "interactive",
+    "goal": "The app loads and local practice play still works after the backend refactor",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "steps": [
+      "Press Local 2P Practice"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "HOLD TO THROW"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "100/100"
+      }
+    ]
+  }
+}

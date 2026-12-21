@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "quick-match-queue-cancel",
+    "kind": "interactive",
+    "goal": "Quick match queueing and cancelling still work through the refactored matchmaking module",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "steps": [
+      "Sign in",
+      "Open the Online lobby",
+      "Press Find Random Match",
+      "Press Cancel Queue"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Fence Duel"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Online Lobby"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Finding an opponent"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Find Random Match"
+      }
+    ]
+  }
+}

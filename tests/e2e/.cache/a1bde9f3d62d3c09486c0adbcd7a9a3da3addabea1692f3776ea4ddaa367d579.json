@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-21T20:04:36.452Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"TRIPLE skill — 3 shots, 0.6x each\"",
+        "target": {
+          "role": "button",
+          "name": "TRIPLE skill — 3 shots, 0.6x each"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "skills-row-and-arm.e2e.ts::skills-row-and-arm",
+      "targetId": "web",
+      "instructionDigest": "7aca279fc766f05312115dc591ed9b78ab9dcee122a84f37c72decc498c22fc9",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed the TRIPLE skill button; it now shows as armed (\"TRIPLE skill — 3 shots, 0.6x each (armed)\") and GIANT is no longer armed.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "GIANT skill — 2x size, 1.5x damage"
+      },
+      {
+        "role": "button",
+        "name": "TRIPLE skill — 3 shots, 0.6x each (armed)",
+        "states": [
+          "pressed"
+        ]
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "GIANT skill — 2x size, 1.5x damage (armed)",
+        "states": [
+          "pressed"
+        ]
+      },
+      {
+        "role": "button",
+        "name": "TRIPLE skill — 3 shots, 0.6x each"
+      }
+    ],
+    "endWaitMs": 10615,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

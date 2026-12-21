@@ -1,0 +1,181 @@
+type Value = 
+ variant {
+   "bool": bool;
+   float: float64;
+   "int": int;
+   "nat": nat;
+   "null";
+   "text": text;
+ };
+type UserRole = 
+ variant {
+   admin;
+   guest;
+   user;
+ };
+type Timestamp = int;
+type SkillState = 
+ record {
+   armed: bool;
+   used: bool;
+ };
+type SkillId = 
+ variant {
+   giant;
+   triple;
+ };
+type ShotRecord = 
+ record {
+   angle: nat;
+   damage: nat;
+   hitPlayer: opt PlayerId;
+   impactX: nat;
+   impactY: nat;
+   power: nat;
+   seq: nat;
+   shooter: PlayerId;
+   skill: opt SkillId;
+   triple: bool;
+   wind: int;
+ };
+type ShotInput = 
+ record {
+   angle: nat;
+   power: nat;
+   skill: opt SkillId;
+ };
+type RoomView = 
+ record {
+   code: text;
+   createdAt: Timestamp;
+   creator: PlayerId;
+   joinable: bool;
+   matchId: opt nat;
+ };
+type Result__1 = 
+ record {
+   hasMore: bool;
+   rows: vec vec Cell;
+ };
+type Result_4 = 
+ variant {
+   err: Error;
+   ok;
+ };
+type Result_3 = 
+ variant {
+   err: text;
+   ok;
+ };
+type Result_2 = 
+ variant {
+   err: text;
+   ok: QueueStatus;
+ };
+type Result_1 = 
+ variant {
+   err: text;
+   ok: RoomView;
+ };
+type Result = 
+ variant {
+   err: text;
+   ok: Match;
+ };
+type QueueStatus = 
+ record {
+   matchedMatchId: opt nat;
+   position: opt nat;
+   waiting: bool;
+ };
+type PlayerSkills = 
+ record {
+   giant: SkillState;
+   triple: SkillState;
+ };
+type PlayerId = principal;
+type MatchStatus = 
+ variant {
+   active;
+   finished;
+ };
+type Match = 
+ record {
+   createdAt: Timestamp;
+   currentTurn: PlayerId;
+   id: nat;
+   lastShot: opt ShotRecord;
+   p1: PlayerId;
+   p1Hp: nat;
+   p1Skills: PlayerSkills;
+   p2: PlayerId;
+   p2Hp: nat;
+   p2Skills: PlayerSkills;
+   seq: nat;
+   status: MatchStatus;
+   turnDeadline: Timestamp;
+   wind: int;
+   winner: opt PlayerId;
+ };
+type Error = 
+ variant {
+   AmbiguousAttribute: record {
+                         field: text;
+                         sources: vec text;
+                       };
+   FrontendOriginMismatch: record {
+                             expected: vec text;
+                             got: text;
+                           };
+   FrontendOriginsNotConfigured;
+   MalformedCandid;
+   MissingField: text;
+   MixedSsoSources: record {
+                      otherKeys: vec text;
+                      ssoKeys: vec text;
+                    };
+   NoAttributes;
+   Stale: record {ageNs: nat;};
+   UnknownNonce;
+   UntrustedSsoSource: record {domain: text;};
+ };
+type Cell = 
+ record {
+   name: text;
+   value: Value;
+ };
+service : {
+  _initialize_access_control: () -> ();
+  _internet_identity_sign_in_finish: () -> (Result_4);
+  _internet_identity_sign_in_start: () -> (blob);
+  assignCallerUserRole: (user: principal, role: UserRole) -> ();
+  /// Leave the Quick Match queue.
+  cancelQueue: () -> (Result_2);
+  /// Cancel a room the caller created.
+  cancelRoom: (code: text) -> (Result_3);
+  /// Claim the win after the active player's 30-second deadline passed.
+  claimTimeoutWin: (id: nat) -> (Result);
+  /// Create a custom room with a 6-character code.
+  createRoom: () -> (Result_1);
+  /// Join the Quick Match queue.
+  enqueueQuickMatch: () -> (Result_2);
+  execute: (qJson: text) -> (Result__1) query;
+  getApiDoc: () -> (text) query;
+  getCallerUserRole: () -> (UserRole) query;
+  /// Read a match by id.
+  getMatch: (id: nat) -> (opt Match) query;
+  /// The caller's active match, if any.
+  getMyActiveMatch: () -> (opt Match) query;
+  /// The caller's queue status.
+  getQueueStatus: () -> (QueueStatus) query;
+  /// Read a room by code. Declared as an update (not a query) so the lobby's
+  /// poll observes a just-committed `cancelRoom`/`joinRoom` instead of a stale
+  /// query replica that can still report the room as joinable.
+  getRoom: (code: text) -> (opt RoomView);
+  isCallerAdmin: () -> (bool) query;
+  /// Join a room by code; the match starts immediately.
+  joinRoom: (code: text) -> (Result_1);
+  schema: () -> (text) query;
+  /// Submit the active player's throw for a match.
+  submitThrow: (id: nat, input: ShotInput) -> (Result);
+}

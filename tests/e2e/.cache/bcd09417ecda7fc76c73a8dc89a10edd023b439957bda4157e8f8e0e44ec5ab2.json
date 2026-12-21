@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-21T19:37:37.641Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "longPress",
+        "summary": "long-press button \"HOLD TO THROW\"",
+        "target": {
+          "role": "button",
+          "name": "HOLD TO THROW"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "aim-and-throw.e2e.ts::aim-and-throw",
+      "targetId": "web",
+      "instructionDigest": "a77857aa9d92b23966e72402673a2c77cfb4e03f46c90a5aed6eaf124dd4d7ef",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Held HOLD TO THROW: power charged to 49% with the aim slider disabled during the hold, then on release the throw fired — the projectile flew and the turn passed to Player 2 (Player 2 now highlighted, aim reset to 45°, power back to 0%).",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "45°"
+      },
+      {
+        "text": "49%"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "65°"
+      },
+      {
+        "text": "0%"
+      }
+    ],
+    "endWaitMs": 15416,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

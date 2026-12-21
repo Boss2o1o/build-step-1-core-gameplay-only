@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-21T20:49:59.843Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Local 2P Practice Same-screen duel, no …\"",
+        "target": {
+          "role": "button",
+          "name": "Local 2P Practice Same-screen duel, no sign-in needed"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"GIANT skill — 2x size, 1.5x damage\"",
+        "target": {
+          "role": "button",
+          "name": "GIANT skill — 2x size, 1.5x damage"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "giant-throw-used.e2e.ts::giant-throw-used",
+      "targetId": "web",
+      "instructionDigest": "a5f6ae6a936aa7a55ae131cf3cc83c071a078cc3e0fcb53d9d5a0595adc55e1f",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Opened Local 2P Practice and pressed the GIANT skill button; it now reads \"GIANT skill — 2x size, 1.5x damage (armed)\" and is pressed. HOLD TO THROW is still available for the next step.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Player 1"
+      },
+      {
+        "text": "100/100"
+      },
+      {
+        "text": "Player 2"
+      },
+      {
+        "name": "Fence Duel playfield: Cat on the left, Dog on the right, wooden fence in the middle"
+      },
+      {
+        "text": "Skills"
+      },
+      {
+        "text": "GIANT"
+      },
+      {
+        "text": "TRIPLE"
+      },
+      {
+        "text": "Aim"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Fence Duel"
+      },
+      {
+        "text": "Lob striped balls over the fence. Cat versus Dog."
+      },
+      {
+        "text": "Local 2P Practice"
+      },
+      {
+        "text": "Same-screen duel, no sign-in needed"
+      },
+      {
+        "text": "Online PvP"
+      },
+      {
+        "text": "Sign in with Internet Identity to play online"
+      },
+      {
+        "text": "Online play needs sign-in."
+      },
+      {
+        "role": "button",
+        "name": "Sign in with Internet Identity"
+      }
+    ],
+    "endWaitMs": 10646,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

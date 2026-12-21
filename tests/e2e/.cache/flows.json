@@ -1,0 +1,264 @@
+{
+  "version": 1,
+  "flows": {
+    "aim-and-wind-badge": {
+      "flowId": "aim-and-wind-badge",
+      "specDigest": "acde225551a73a50888d2e00525784fd946e5ca4cd6c6f819700f4c74fdcba5b",
+      "status": "recorded",
+      "recordedAt": "2026-12-21T20:52:39.502Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "2d77e37914a69d2309f4283d2b1828a1c2b02134f68f9255892f395e6ae11eef.json",
+        "ceb097b2db2c5c0267f1cbbe4a620465089c2799a0ac9c5f06db2fdac288058a.json"
+      ],
+      "ranAfter": [
+        "aim-slider-bounds",
+        "giant-throw-used",
+        "skills-row-and-arm",
+        "triple-throw-turn",
+        "turn-resets-angle"
+      ],
+      "ranWith": [
+        "aim-slider-bounds",
+        "giant-throw-used",
+        "skills-row-and-arm",
+        "triple-throw-turn",
+        "turn-resets-angle"
+      ],
+      "passedTree": "2990b56b757d68e920ddc17d69cf0f7b63317b58",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "aim-slider-bounds": {
+      "flowId": "aim-slider-bounds",
+      "specDigest": "61379e2f318dfe671108bc25a59913ab917f1e1f8b173c511c4bc44d837243e3",
+      "status": "recorded",
+      "recordedAt": "2026-12-21T20:52:39.488Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "5ac2fd2a0eece7d4b830d28d416b488f4426d49bc93d6046204201011e1bc616.json",
+        "7a7a0e28c7e93263cc8510a81d6a3764b8ad88c4104f549663963a89fb990c9a.json"
+      ],
+      "ranAfter": [],
+      "ranWith": [],
+      "passedTree": "2990b56b757d68e920ddc17d69cf0f7b63317b58",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "custom-room-create-cancel": {
+      "flowId": "custom-room-create-cancel",
+      "specDigest": "8375407d53ae76c3db47a05693475df6e9b7442412ba5dd066543ebc4628b187",
+      "status": "recorded",
+      "recordedAt": "2026-12-21T22:19:33.837Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "8e764f5e5495caf7bd0d45087f3430ed7cc1dbd50b6e019b40da1b8fd8668b8d.json",
+        "22e4aa818e8cc99b34dca2636c1f8090da4c28bf0dfa07b09d7464385a951ab8.json",
+        "79a3b462f19e28df5d9ad13486cd2a940f81836ab5fd2772a8c8e13e2cf16d10.json",
+        "c60fd4d28b85e4fd29e2ce403087d9e1a0a98930437563a10d8fd2ca32cc8ff8.json"
+      ],
+      "ranAfter": [
+        "home-and-local-practice",
+        "online-lobby-signin",
+        "quick-match-queue-cancel"
+      ],
+      "ranWith": [
+        "home-and-local-practice",
+        "online-lobby-signin",
+        "quick-match-queue-cancel"
+      ]
+    },
+    "giant-throw-used": {
+      "flowId": "giant-throw-used",
+      "specDigest": "a1b04081ffd65b110943048908ebc66558dec469d1bec7e8140caae110e002ab",
+      "status": "recorded",
+      "recordedAt": "2026-12-21T20:52:39.500Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "f6c5e7727d72e067f6d761c43b22dfec994138d1f184d2975da1cd6641b9ac0f.json",
+        "47cd9a995674c00b0abadb7f1a2963bd4bf81b44ff4d504f9fd8383360d98f76.json",
+        "d2e6854cfa41e24667996b5bfacfa1e264b7669080e78c5b9d85b81100d5bc5a.json"
+      ],
+      "ranAfter": [
+        "aim-slider-bounds",
+        "skills-row-and-arm",
+        "turn-resets-angle"
+      ],
+      "ranWith": [
+        "aim-slider-bounds",
+        "skills-row-and-arm",
+        "turn-resets-angle"
+      ],
+      "passedTree": "2990b56b757d68e920ddc17d69cf0f7b63317b58",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "home-and-local-practice": {
+      "flowId": "home-and-local-practice",
+      "specDigest": "c6516844338d3334a48ba6f29510ef126166717245c0c453a4e09ebdb8081a47",
+      "status": "recorded",
+      "recordedAt": "2026-12-21T22:14:59.613Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "657fb0c92dade627629a8bc04a63f927b42bbb9eabab280d30e7f58582c3d57f.json"
+      ],
+      "ranAfter": [],
+      "ranWith": [],
+      "passedTree": "c07b6f210bad9101e647944c322b8e5eeab8f571",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "online-lobby-signin": {
+      "flowId": "online-lobby-signin",
+      "specDigest": "dbb46afa5ad9ed6b3c038ee20196ee34cd0c826f4a5293eb5471cc1410115529",
+      "status": "recorded",
+      "recordedAt": "2026-12-21T22:19:33.821Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "cd3efaa43de22a334667ff2bc2e693e79da669857146e0e4b50af8588e1aef5c.json",
+        "4b59eb085eaa92750a48d067d9cca4765e3828ae0a66b1661e6672130cc2957b.json"
+      ],
+      "ranAfter": [
+        "home-and-local-practice"
+      ],
+      "ranWith": [
+        "home-and-local-practice"
+      ]
+    },
+    "quick-match-pairing": {
+      "flowId": "quick-match-pairing",
+      "specDigest": "1cfe1a03cafa0f8e972044ccddd619d561f1420f70d45882af6260d1de917830",
+      "status": "recorded",
+      "recordedAt": "2026-12-21T22:19:33.819Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "9dc23e1543c093ea732b4e38649c3eae65990e4504484069415e6a7c16669ba6.json",
+        "84fc56bccb2289a3120435f8e82890d7510b97ab265bcdbfb303a3b4a4c827fa.json",
+        "706ce16c76a999779d8a38221d53780e11f9472ba94bd9b556c6707e07175536.json"
+      ],
+      "ranAfter": [
+        "aim-and-wind-badge",
+        "aim-slider-bounds",
+        "giant-throw-used",
+        "skills-row-and-arm",
+        "triple-throw-turn",
+        "turn-resets-angle"
+      ],
+      "ranWith": [
+        "aim-and-wind-badge",
+        "aim-slider-bounds",
+        "giant-throw-used",
+        "skills-row-and-arm",
+        "triple-throw-turn",
+        "turn-resets-angle"
+      ]
+    },
+    "quick-match-queue-cancel": {
+      "flowId": "quick-match-queue-cancel",
+      "specDigest": "208a8f9b78cfd1a157880592301ef44fe6b3dc237e6db3b1c270a4d59496eb20",
+      "status": "recorded",
+      "recordedAt": "2026-12-21T22:19:33.836Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "b7d89bed75e0e4af5d4f44f11c2b1ae8cfa425b2a03c90da424cece18725823c.json",
+        "28f2ffaca14f5227a733f51d886f6b0bceeb42d02091c96a578b1bde5f7a304a.json",
+        "6e7c31980b8f10006059a0777df70e9ffb5251ce5b7a1e29f9bdfbcbbffcfc69.json",
+        "b1eb6daa276ec42af523fae67f5dc1af25b2feded68281d3af88d8803694ece9.json"
+      ],
+      "ranAfter": [
+        "home-and-local-practice",
+        "online-lobby-signin"
+      ],
+      "ranWith": [
+        "home-and-local-practice",
+        "online-lobby-signin"
+      ]
+    },
+    "skills-row-and-arm": {
+      "flowId": "skills-row-and-arm",
+      "specDigest": "99ae5a017039aa3e875c2d9ee454c49642ccf285e2f6e069ed6ebc0fd11855c3",
+      "status": "recorded",
+      "recordedAt": "2026-12-21T20:52:39.498Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "7d25053c66767382773c10222b56eaeee17d8588978931ffe5c46759002470b0.json",
+        "a1bde9f3d62d3c09486c0adbcd7a9a3da3addabea1692f3776ea4ddaa367d579.json"
+      ],
+      "noChangeSteps": [
+        2
+      ],
+      "ranAfter": [
+        "aim-slider-bounds",
+        "turn-resets-angle"
+      ],
+      "ranWith": [
+        "aim-slider-bounds",
+        "turn-resets-angle"
+      ],
+      "passedTree": "2990b56b757d68e920ddc17d69cf0f7b63317b58",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "triple-throw-turn": {
+      "flowId": "triple-throw-turn",
+      "specDigest": "e72dabfe43da82a25cdea252ab0f4b89bb1f35630ab281f723757431115440e7",
+      "status": "recorded",
+      "recordedAt": "2026-12-21T20:52:39.501Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "c4c86ee2864b5854769672baf32d0c43092997953d0d0fc888cb388dbe090c59.json",
+        "e70eeb2569aedf6c5601ae5f22b75857f722116e41ee90a02af90ca7943de9a9.json",
+        "5cc0dd8ba4c1d46f828543e46d971a09005faf9c3479fcfe300b948ed63912e8.json"
+      ],
+      "ranAfter": [
+        "aim-slider-bounds",
+        "giant-throw-used",
+        "skills-row-and-arm",
+        "turn-resets-angle"
+      ],
+      "ranWith": [
+        "aim-slider-bounds",
+        "giant-throw-used",
+        "skills-row-and-arm",
+        "turn-resets-angle"
+      ],
+      "passedTree": "2990b56b757d68e920ddc17d69cf0f7b63317b58",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "turn-resets-angle": {
+      "flowId": "turn-resets-angle",
+      "specDigest": "a4e945b99e5677e3d0f22ba7293bcc44f9bdf093f468b0333ffecdc6c80ecfa3",
+      "status": "recorded",
+      "recordedAt": "2026-12-21T20:52:39.496Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "9e42ffc98cdec5431798ddeb9c452e178c159df0108f694160a8771feab0d642.json",
+        "877871075e5a10d3318024827f8f45f4635e287511d598ea465c3bf4a8830071.json"
+      ],
+      "ranAfter": [
+        "aim-slider-bounds"
+      ],
+      "ranWith": [
+        "aim-slider-bounds"
+      ],
+      "passedTree": "2990b56b757d68e920ddc17d69cf0f7b63317b58",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    }
+  }
+}

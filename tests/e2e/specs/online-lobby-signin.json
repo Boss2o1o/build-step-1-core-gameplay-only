@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "online-lobby-signin",
+    "kind": "interactive",
+    "goal": "A signed-in player reaches the online lobby served by the refactored backend",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "steps": [
+      "Sign in",
+      "Open the Online lobby"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Fence Duel"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Quick Match"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "giant-throw-used",
+    "kind": "interactive",
+    "goal": "A Giant throw is used up for that player and the skill row shows it as used",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press GIANT",
+      "Hold HOLD TO THROW and release it",
+      "Press GIANT"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "AIM"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "HOLD TO THROW"
+      },
+      {
+        "afterStep": 2,
+        "assert": "The screen shows \"GIANT\""
+      }
+    ]
+  }
+}

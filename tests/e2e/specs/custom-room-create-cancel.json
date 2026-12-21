@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "custom-room-create-cancel",
+    "kind": "interactive",
+    "goal": "Creating and cancelling a custom 6-character room still works",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "steps": [
+      "Sign in",
+      "Open the Online lobby",
+      "Press Create Room",
+      "Press Cancel Room"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Fence Duel"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Online Lobby"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Room Code"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Find Random Match"
+      }
+    ]
+  }
+}
